@@ -1,0 +1,13 @@
+id,name,email,role,status
+2,María Fernanda López,maria.lopez@example.com,Editor,active
+3,José Ramírez,jose.ramirez@example.com,Viewer,inactive
+4,Ana Lucía Peña,ana.pena@example.com,Supervisor,active
+6,Valentina Córdoba,valentina.cordoba@example.com,Editor,active
+7,Héctor Salinas,hector.salinas@example.com,Auditor,inactive
+8,Gabriela Ríos,gabriela.rios@example.com,Viewer,active
+9,Andrés Felipe Muñoz,andres.munoz@example.com,Editor,inactive
+10,Laura Sofía Gutiérrez,laura.gutierrez@example.com,Supervisor,active
+11,Diego Alejandro Torres,diego.torres@example.com,Viewer,active
+12,Camila Restrepo,camila.restrepo@example.com,Auditor,active
+13,Santiago Núñez,santiago.nunez@example.com,Editor,active
+14,Paola Andrea Vargas,paola.vargas@example.com,Viewer,inactive

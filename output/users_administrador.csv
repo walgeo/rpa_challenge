@@ -1,0 +1,4 @@
+id,name,email,role,status
+1,"Carlos Méndez",carlos.mendez@example.com,Administrador,active
+5,"Roberto Díaz",roberto.diaz@example.com,Administrador,active
+15,"Fernando José Castillo",fernando.castillo@example.com,Administrador,inactive

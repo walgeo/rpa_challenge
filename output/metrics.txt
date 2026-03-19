@@ -1,0 +1,28 @@
+
+============================================================
+              METRICAS DE EJECUCION RPA
+============================================================
+Estado final   : SUCCESS
+Inicio         : 2026-03-18 19:13:41
+Fin            : 2026-03-18 19:13:52
+Duracion total : 11.563 s
+
+--- Pasos ---
+  [OK  ]  Abrir aplicacion web                        581 ms
+  [OK  ]  Login y validacion pantalla Users           643 ms
+  [OK  ]  Descargar users.csv                         8.449 s
+  [OK  ]  Filtrar y guardar filtered_users.csv        8 ms
+  [OK  ]  Filtrar Administrador en la web             190 ms
+  [OK  ]  Exportar users_administrador.csv            342 ms
+  [OK  ]  Generar consolidated_users.csv              4 ms
+  [OK  ]  Validar consolidado vs original             1 ms
+  [OK  ]  Logout y validacion pantalla Login          125 ms
+
+--- Contadores ---
+  users.csv reintentos de descarga      : 3
+  users.csv filas                       : 15
+  filtered_users.csv filas              : 12
+  users_administrador.csv reintentos de descarga: 1
+  users_administrador.csv filas         : 3
+  consolidated_users.csv filas          : 15
+============================================================
